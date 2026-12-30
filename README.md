@@ -18,7 +18,7 @@ Os três Princes foram testados no emulador e no MiSTer FPGA, mas ainda não for
 
 | | Jogo | Sistema | |
 |---|---|---|---|
-| <img src="imagens/jeanne-darc-1.jpg" width="260" alt="Jeanne d'Arc"> | **Jeanne d'Arc**<br>Versão nova em testes, download em breve | PSP | [**Abrir**](https://github.com/GuhClemente/Jeanne-dArc-PSP-PTBR) |
+| <img src="imagens/jeanne-darc-1.jpg" width="260" alt="Jeanne d'Arc"> | **Jeanne d'Arc** | PSP | [**Abrir**](https://github.com/GuhClemente/Jeanne-dArc-PSP-PTBR) |
 | <img src="imagens/dirge-of-cerberus-1.jpg" width="260" alt="Dirge of Cerberus"> | **Dirge of Cerberus: Final Fantasy VII** | PlayStation 2 | [**Abrir**](https://github.com/GuhClemente/Dirge-of-Cerberus-PS2-PTBR) |
 | <img src="imagens/baldurs-gate-dark-alliance-2-2.jpg" width="260" alt="Baldur's Gate: Dark Alliance II"> | **Baldur's Gate: Dark Alliance II** | PlayStation 2 | [**Abrir**](https://github.com/GuhClemente/Baldurs-Gate-Dark-Alliance-2-PS2-PTBR) |
 | <img src="imagens/the-3rd-birthday-2.jpg" width="260" alt="The 3rd Birthday"> | **The 3rd Birthday** | PSP | [**Abrir**](https://github.com/GuhClemente/The-3rd-Birthday-PSP-PTBR) |
