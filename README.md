@@ -2,6 +2,8 @@
 
 Todas as traduções e dublagens de jogos de [@GuhClemente](https://youtube.com/@GuhClemente). **Tudo aqui é grátis.** Nenhum jogo, tradução ou dublagem é vendido. Clique em **Abrir** para ver a página do jogo, com o download e o passo a passo.
 
+**Discord:** [Guh and Friends](https://discord.gg/rUDHaXDTPD), para falar das traduções, e [Karamelo Emu](https://discord.gg/tXKCvvybWq), para o emulador.
+
 > **Os jogos não vêm junto.** Cada download é um patch: você aplica na sua própria cópia, e ela passa a ficar em português.
 
 ## Dublados e traduzidos
