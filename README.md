@@ -28,16 +28,20 @@ Os três Princes foram testados no emulador e no MiSTer FPGA, mas ainda não for
 
 ## Em andamento
 
-Ainda sem download.
+Ainda sem download. Cada página mostra o que está pronto e o que falta.
 
-| Jogo | Sistema | Como está |
-|---|---|---|
-| Cyberia | MS-DOS e Saturn | Traduzido e dublado, em teste |
-| Flashback | Sega CD, Saturn e MS-DOS | Traduzido, com dublagem no Sega CD e no Saturn, em teste |
-| Full Throttle | PC, ScummVM e MS-DOS | Dublagem gravada, preparando o patch |
-| Radiata Stories | PlayStation 2 | Textos traduzidos, nos testes finais |
-| System Shock 2 Remastered | PC | Textos traduzidos, preparando o patch |
-| Fairy Tail 2 | PC | Traduzido, em revisão |
+| | Jogo | Sistema | |
+|---|---|---|---|
+| <img src="imagens/full-throttle.jpg" width="260" alt="Full Throttle"> | **Full Throttle**<br>Dublado, com ajustes de volume em andamento | PC, ScummVM e MS-DOS | [**Abrir**](https://github.com/GuhClemente/Full-Throttle-Dublado-PTBR) |
+| <img src="imagens/cyberia.jpg" width="260" alt="Cyberia"> | **Cyberia**<br>Traduzido e dublado, em teste | MS-DOS e Saturn | [**Abrir**](https://github.com/GuhClemente/Cyberia-DOS-Saturn-PTBR) |
+| <img src="imagens/flashback.jpg" width="260" alt="Flashback"> | **Flashback**<br>Traduzido, com dublagem no Sega CD e no Saturn, em teste | Sega CD, Saturn e MS-DOS | [**Abrir**](https://github.com/GuhClemente/Flashback-PTBR) |
+| <img src="imagens/policenauts.jpg" width="260" alt="Policenauts"> | **Policenauts**<br>Textos traduzidos, dublagem em andamento | Saturn | [**Abrir**](https://github.com/GuhClemente/Policenauts-Saturn-PTBR) |
+| <img src="imagens/radiata-stories.jpg" width="260" alt="Radiata Stories"> | **Radiata Stories**<br>Textos traduzidos, nos testes finais | PlayStation 2 | [**Abrir**](https://github.com/GuhClemente/Radiata-Stories-PS2-PTBR) |
+| <img src="imagens/system-shock-2.jpg" width="260" alt="System Shock 2 Remaster"> | **System Shock 2 Remaster**<br>O jogo já tem textos oficiais em português. A ideia é fazer a dublagem e as placas | PC | [**Abrir**](https://github.com/GuhClemente/System-Shock-2-PC-PTBR) |
+|  | **Snoopy & The Great Mystery Club**<br>Traduzido, download em breve | PC | [**Abrir**](https://github.com/GuhClemente/Snoopy-Great-Mystery-Club-PC-PTBR) |
+|  | **Fairy Tail 2**<br>Traduzido, em revisão | PC | [**Abrir**](https://github.com/GuhClemente/Fairy-Tail-2-PC-PTBR) |
+|  | **Donkey Kong Country Returns HD**<br>No começo | Switch | [**Abrir**](https://github.com/GuhClemente/Donkey-Kong-Country-Returns-HD-PTBR) |
+|  | **Star Ocean: Till the End of Time**<br>No começo | PlayStation 2 | [**Abrir**](https://github.com/GuhClemente/Star-Ocean-3-PS2-PTBR) |
 
 ## Quer aprender a traduzir?
 
