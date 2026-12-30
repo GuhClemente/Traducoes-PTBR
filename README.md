@@ -1,0 +1,69 @@
+# Central de traduções: jogos em português do Brasil
+
+Todas as traduções e dublagens de jogos já lançadas por [@GuhClemente](https://youtube.com/@GuhClemente). **Tudo aqui é grátis.** Nenhum jogo, tradução ou dublagem é vendido. Clique em **Abrir** para ver a página do jogo, com o download e o passo a passo.
+
+> **Os jogos não vêm junto.** Cada download é um patch: você aplica na sua própria cópia, e ela passa a ficar em português.
+
+## Dublados e traduzidos
+
+| | Jogo | Sistema | |
+|---|---|---|---|
+| <img src="imagens/prince-1-snes.jpg" width="260" alt="Prince of Persia"> | **Prince of Persia**<br>Textos traduzidos e 8 narrações | Super Nintendo | [**Abrir**](https://github.com/GuhClemente/Prince-of-Persia-SNES-PTBR) |
+| <img src="imagens/prince-2-snes.jpg" width="260" alt="Prince of Persia 2 de Super Nintendo"> | **Prince of Persia 2**<br>Textos traduzidos e 20 falas dubladas | Super Nintendo | [**Abrir**](https://github.com/GuhClemente/Prince-of-Persia-2-SNES-PTBR) |
+| <img src="imagens/prince-2-dos.jpg" width="260" alt="Prince of Persia 2 de MS-DOS"> | **Prince of Persia 2**<br>Textos traduzidos e 56 falas, em todas as cenas | MS-DOS | [**Abrir**](https://github.com/GuhClemente/Prince-of-Persia-2-DOS-PTBR) |
+| <img src="imagens/zeroigar-2.jpg" width="260" alt="Zeroigar"> | **Choujin Heiki Zeroigar**<br>Textos, legendas e dublagem | PC-FX | [**Abrir**](jogos/zeroigar.md) |
+| <img src="imagens/satellite-reign-1.jpg" width="260" alt="Satellite Reign"> | **Satellite Reign**<br>Textos traduzidos, com ou sem dublagem | PC | [**Abrir**](jogos/satellite-reign.md) |
+
+Os três Princes foram testados no emulador, mas ainda não foram jogados do começo ao fim.
+
+| | Jogo | Sistema | |
+|---|---|---|---|
+| <img src="imagens/dirge-of-cerberus-1.jpg" width="260" alt="Dirge of Cerberus"> | **Dirge of Cerberus: Final Fantasy VII** | PlayStation 2 | [**Abrir**](jogos/dirge-of-cerberus.md) |
+| <img src="imagens/baldurs-gate-dark-alliance-2-2.jpg" width="260" alt="Baldur's Gate: Dark Alliance II"> | **Baldur's Gate: Dark Alliance II** | PlayStation 2 | [**Abrir**](jogos/baldurs-gate-dark-alliance-2.md) |
+| <img src="imagens/the-3rd-birthday-2.jpg" width="260" alt="The 3rd Birthday"> | **The 3rd Birthday** | PSP | [**Abrir**](jogos/the-3rd-birthday.md) |
+| <img src="imagens/samurai-shodown-rpg-1.jpg" width="260" alt="Samurai Shodown RPG"> | **Samurai Shodown RPG** | Neo Geo CD | [**Abrir**](jogos/samurai-shodown-rpg.md) |
+| <img src="imagens/alisia-dragoon-1.jpg" width="260" alt="Alisia Dragoon"> | **Alisia Dragoon** | Mega Drive | [**Abrir**](https://github.com/GuhClemente/Alisia-Dragoon-MegaDrive-PTBR) |
+| <img src="imagens/rusty-1.jpg" width="260" alt="Rusty"> | **Rusty**<br>Em teste: falta jogar do começo ao fim | MS-DOS | [**Abrir**](jogos/rusty.md) |
+
+## Em andamento
+
+Ainda sem download.
+
+| Jogo | Sistema | Como está |
+|---|---|---|
+| Cyberia | MS-DOS e Saturn | Traduzido e dublado, em teste |
+| Flashback | Sega CD, Saturn e MS-DOS | Traduzido, com dublagem no Sega CD e no Saturn, em teste |
+| Jeanne d'Arc | PSP | Traduzido, corrigindo travamentos |
+| Full Throttle | PC, ScummVM e MS-DOS | Dublagem gravada, preparando o patch |
+| Radiata Stories | PlayStation 2 | Textos traduzidos, nos testes finais |
+| System Shock 2 Remastered | PC | Textos traduzidos, preparando o patch |
+| Fairy Tail 2 | PC | Traduzido, em revisão |
+
+## Quer aprender a traduzir?
+
+Estes tutoriais são grátis e trazem os scripts para baixar:
+
+1. **[Alisia Dragoon](https://github.com/GuhClemente/Alisia-Dragoon-MegaDrive-PTBR/tree/main/tutorial_masterclass)**: comece por aqui. São cinco aulas que vão dos textos escondidos no cartucho até o patch pronto.
+2. **[Prince of Persia](https://github.com/GuhClemente/Prince-of-Persia-SNES-PTBR/tree/main/tutorial)** e **[Prince of Persia 2](https://github.com/GuhClemente/Prince-of-Persia-2-SNES-PTBR/tree/main/tutorial)** no Super Nintendo: textos, acentos e telas.
+3. **[Prince of Persia 2](https://github.com/GuhClemente/Prince-of-Persia-2-DOS-PTBR/tree/main/tutorial)** no MS-DOS: arquivos do jogo, letras desenhadas e erros reais.
+
+### E a dublagem?
+
+As vozes destes projetos foram feitas com inteligência artificial. Para criar as suas, há várias ferramentas:
+
+- [ElevenLabs](https://elevenlabs.io) e [Fish Audio](https://fish.audio), que funcionam pela internet;
+- [Coqui XTTS](https://github.com/idiap/coqui-ai-TTS), que roda no seu próprio computador.
+
+Os tutoriais ensinam a tradução. Os scripts de dublagem não estão disponíveis aqui.
+
+## Dúvidas comuns
+
+**O patch deu erro. E agora?** Quase sempre a cópia do jogo é de outra versão. Confira o arquivo pedido na página do jogo.
+
+**Achei um erro de texto.** Abra uma [issue](https://github.com/GuhClemente/Traducoes-PTBR/issues) com o nome do jogo e, se puder, uma foto da tela.
+
+## Créditos
+
+Tradução por [@GuhClemente](https://youtube.com/@GuhClemente). Quem ajudou em cada projeto aparece na página do jogo.
+
+São trabalhos de fã, sem fins lucrativos e sem ligação com as empresas dos jogos. Os nomes e as imagens dos jogos pertencem aos seus donos. Não venda estes patches nem distribua os jogos já traduzidos.

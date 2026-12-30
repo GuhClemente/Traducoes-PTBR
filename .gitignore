@@ -1,0 +1,18 @@
+# Os patches vao para as Releases, nao para o repositorio
+pacotes/
+
+# Nunca subir jogos
+*.iso
+*.cso
+*.chd
+*.bin
+*.cue
+*.rom
+*.sfc
+*.smc
+*.md5
+*.sav
+.env*
+
+# Paginas ainda nao prontas
+_rascunho/
