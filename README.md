@@ -74,4 +74,6 @@ Os tutoriais ensinam a tradução. Os scripts de dublagem não estão disponíve
 
 Tradução por [@GuhClemente](https://youtube.com/@GuhClemente). Quem ajudou em cada projeto aparece na página do jogo.
 
+**Esquecemos de alguém?** Se você ajudou em algum projeto e seu nome não está lá, fale com a gente no [Discord](https://discord.gg/rUDHaXDTPD) ou [por aqui](https://github.com/GuhClemente/Traducoes-PTBR/issues), que colocamos o seu crédito.
+
 São trabalhos de fã, sem fins lucrativos e sem ligação com as empresas dos jogos. Os nomes e as imagens dos jogos pertencem aos seus donos. Não venda estes patches nem distribua os jogos já traduzidos.
