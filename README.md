@@ -10,12 +10,12 @@ Todas as traduções e dublagens de jogos de [@GuhClemente](https://youtube.com/
 
 | | Jogo | Sistema | |
 |---|---|---|---|
-| <img src="imagens/prince-1-snes.jpg" width="260" alt="Prince of Persia"> | **Prince of Persia**<br>Textos traduzidos e 8 narrações | Super Nintendo | [**Abrir**](https://github.com/GuhClemente/Prince-of-Persia-SNES-PTBR) |
-| <img src="imagens/prince-2-snes.jpg" width="260" alt="Prince of Persia 2 de Super Nintendo"> | **Prince of Persia 2**<br>Textos traduzidos e 20 falas dubladas | Super Nintendo | [**Abrir**](https://github.com/GuhClemente/Prince-of-Persia-2-SNES-PTBR) |
+| <img src="imagens/prince-1-snes.jpg" width="260" alt="Prince of Persia"> | **Prince of Persia**<br>Textos traduzidos e 8 narrações<br>Versão do jogo: americana (USA) | Super Nintendo | [**Abrir**](https://github.com/GuhClemente/Prince-of-Persia-SNES-PTBR) |
+| <img src="imagens/prince-2-snes.jpg" width="260" alt="Prince of Persia 2 de Super Nintendo"> | **Prince of Persia 2**<br>Textos traduzidos e 20 falas dubladas<br>Versão do jogo: americana (USA) | Super Nintendo | [**Abrir**](https://github.com/GuhClemente/Prince-of-Persia-2-SNES-PTBR) |
 | <img src="imagens/prince-2-dos.jpg" width="260" alt="Prince of Persia 2 de MS-DOS"> | **Prince of Persia 2**<br>Textos traduzidos e 56 falas, em todas as cenas | MS-DOS | [**Abrir**](https://github.com/GuhClemente/Prince-of-Persia-2-DOS-PTBR) |
-| <img src="imagens/zeroigar-2.jpg" width="260" alt="Zeroigar"> | **Choujin Heiki Zeroigar**<br>Textos, legendas e dublagem | PC-FX | [**Abrir**](https://github.com/GuhClemente/Zeroigar-PCFX-PTBR) |
+| <img src="imagens/zeroigar-2.jpg" width="260" alt="Zeroigar"> | **Choujin Heiki Zeroigar**<br>Textos, legendas e dublagem<br>Versão do jogo: japonesa com patch em inglês 1.0.1 | PC-FX | [**Abrir**](https://github.com/GuhClemente/Zeroigar-PCFX-PTBR) |
 | <img src="imagens/satellite-reign-1.jpg" width="260" alt="Satellite Reign"> | **Satellite Reign**<br>Textos traduzidos, com ou sem dublagem | PC | [**Abrir**](https://github.com/GuhClemente/Satellite-Reign-PC-PTBR) |
-| <img src="imagens/jeanne-darc-1.jpg" width="260" alt="Jeanne d'Arc"> | **Jeanne d'Arc**<br>Textos traduzidos e vídeos dublados, com ou sem dublagem | PSP | [**Abrir**](https://github.com/GuhClemente/Jeanne-dArc-PSP-PTBR) |
+| <img src="imagens/jeanne-darc-1.jpg" width="260" alt="Jeanne d'Arc"> | **Jeanne d'Arc**<br>Textos traduzidos e vídeos dublados, com ou sem dublagem<br>Versão do jogo: americana (USA) ou UNDUB | PSP | [**Abrir**](https://github.com/GuhClemente/Jeanne-dArc-PSP-PTBR) |
 
 Os três Princes foram testados no emulador e no MiSTer FPGA, mas ainda não foram jogados do começo ao fim.
 
@@ -23,11 +23,11 @@ Os três Princes foram testados no emulador e no MiSTer FPGA, mas ainda não for
 
 | | Jogo | Sistema | |
 |---|---|---|---|
-| <img src="imagens/dirge-of-cerberus-1.jpg" width="260" alt="Dirge of Cerberus"> | **Dirge of Cerberus: Final Fantasy VII** | PlayStation 2 | [**Abrir**](https://github.com/GuhClemente/Dirge-of-Cerberus-PS2-PTBR) |
-| <img src="imagens/baldurs-gate-dark-alliance-2-2.jpg" width="260" alt="Baldur's Gate: Dark Alliance II"> | **Baldur's Gate: Dark Alliance II** | PlayStation 2 | [**Abrir**](https://github.com/GuhClemente/Baldurs-Gate-Dark-Alliance-2-PS2-PTBR) |
-| <img src="imagens/the-3rd-birthday-2.jpg" width="260" alt="The 3rd Birthday"> | **The 3rd Birthday** | PSP | [**Abrir**](https://github.com/GuhClemente/The-3rd-Birthday-PSP-PTBR) |
-| <img src="imagens/samurai-shodown-rpg-1.jpg" width="260" alt="Samurai Shodown RPG"> | **Samurai Shodown RPG** | Neo Geo CD | [**Abrir**](https://github.com/GuhClemente/Samurai-Shodown-RPG-NeoGeoCD-PTBR) |
-| <img src="imagens/alisia-dragoon-1.jpg" width="260" alt="Alisia Dragoon"> | **Alisia Dragoon** | Mega Drive | [**Abrir**](https://github.com/GuhClemente/Alisia-Dragoon-MegaDrive-PTBR) |
+| <img src="imagens/dirge-of-cerberus-1.jpg" width="260" alt="Dirge of Cerberus"> | **Dirge of Cerberus: Final Fantasy VII**<br>Versão do jogo: americana (USA) | PlayStation 2 | [**Abrir**](https://github.com/GuhClemente/Dirge-of-Cerberus-PS2-PTBR) |
+| <img src="imagens/baldurs-gate-dark-alliance-2-2.jpg" width="260" alt="Baldur's Gate: Dark Alliance II"> | **Baldur's Gate: Dark Alliance II**<br>Versão do jogo: americana (USA) | PlayStation 2 | [**Abrir**](https://github.com/GuhClemente/Baldurs-Gate-Dark-Alliance-2-PS2-PTBR) |
+| <img src="imagens/the-3rd-birthday-2.jpg" width="260" alt="The 3rd Birthday"> | **The 3rd Birthday**<br>Versão do jogo: americana (USA) ou UNDUB 1.02 | PSP | [**Abrir**](https://github.com/GuhClemente/The-3rd-Birthday-PSP-PTBR) |
+| <img src="imagens/samurai-shodown-rpg-1.jpg" width="260" alt="Samurai Shodown RPG"> | **Samurai Shodown RPG**<br>Versão do jogo: japonesa com patch em inglês 1.10 | Neo Geo CD | [**Abrir**](https://github.com/GuhClemente/Samurai-Shodown-RPG-NeoGeoCD-PTBR) |
+| <img src="imagens/alisia-dragoon-1.jpg" width="260" alt="Alisia Dragoon"> | **Alisia Dragoon**<br>Versão do jogo: americana (USA) | Mega Drive | [**Abrir**](https://github.com/GuhClemente/Alisia-Dragoon-MegaDrive-PTBR) |
 | <img src="imagens/system-shock-2.jpg" width="260" alt="System Shock 2 Remaster"> | **System Shock 2 Remaster**<br>Para a versão antiga; a atual já tem português oficial | PC | [**Abrir**](https://github.com/GuhClemente/System-Shock-2-PC-PTBR) |
 | <img src="imagens/rusty-1.jpg" width="260" alt="Rusty"> | **Rusty**<br>Em teste: falta jogar do começo ao fim | MS-DOS | [**Abrir**](https://github.com/GuhClemente/Rusty-DOS-PTBR) |
 
