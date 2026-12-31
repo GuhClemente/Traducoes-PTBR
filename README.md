@@ -15,12 +15,14 @@ Todas as traduções e dublagens de jogos de [@GuhClemente](https://youtube.com/
 | <img src="imagens/prince-2-dos.jpg" width="260" alt="Prince of Persia 2 de MS-DOS"> | **Prince of Persia 2**<br>Textos traduzidos e 56 falas, em todas as cenas | MS-DOS | [**Abrir**](https://github.com/GuhClemente/Prince-of-Persia-2-DOS-PTBR) |
 | <img src="imagens/zeroigar-2.jpg" width="260" alt="Zeroigar"> | **Choujin Heiki Zeroigar**<br>Textos, legendas e dublagem | PC-FX | [**Abrir**](https://github.com/GuhClemente/Zeroigar-PCFX-PTBR) |
 | <img src="imagens/satellite-reign-1.jpg" width="260" alt="Satellite Reign"> | **Satellite Reign**<br>Textos traduzidos, com ou sem dublagem | PC | [**Abrir**](https://github.com/GuhClemente/Satellite-Reign-PC-PTBR) |
+| <img src="imagens/jeanne-darc-1.jpg" width="260" alt="Jeanne d'Arc"> | **Jeanne d'Arc**<br>Textos traduzidos e vídeos dublados, com ou sem dublagem | PSP | [**Abrir**](https://github.com/GuhClemente/Jeanne-dArc-PSP-PTBR) |
 
 Os três Princes foram testados no emulador e no MiSTer FPGA, mas ainda não foram jogados do começo ao fim.
 
+## Traduzidos
+
 | | Jogo | Sistema | |
 |---|---|---|---|
-| <img src="imagens/jeanne-darc-1.jpg" width="260" alt="Jeanne d'Arc"> | **Jeanne d'Arc** | PSP | [**Abrir**](https://github.com/GuhClemente/Jeanne-dArc-PSP-PTBR) |
 | <img src="imagens/dirge-of-cerberus-1.jpg" width="260" alt="Dirge of Cerberus"> | **Dirge of Cerberus: Final Fantasy VII** | PlayStation 2 | [**Abrir**](https://github.com/GuhClemente/Dirge-of-Cerberus-PS2-PTBR) |
 | <img src="imagens/baldurs-gate-dark-alliance-2-2.jpg" width="260" alt="Baldur's Gate: Dark Alliance II"> | **Baldur's Gate: Dark Alliance II** | PlayStation 2 | [**Abrir**](https://github.com/GuhClemente/Baldurs-Gate-Dark-Alliance-2-PS2-PTBR) |
 | <img src="imagens/the-3rd-birthday-2.jpg" width="260" alt="The 3rd Birthday"> | **The 3rd Birthday** | PSP | [**Abrir**](https://github.com/GuhClemente/The-3rd-Birthday-PSP-PTBR) |
