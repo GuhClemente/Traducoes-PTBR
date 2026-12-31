@@ -28,6 +28,7 @@ Os três Princes foram testados no emulador e no MiSTer FPGA, mas ainda não for
 | <img src="imagens/the-3rd-birthday-2.jpg" width="260" alt="The 3rd Birthday"> | **The 3rd Birthday** | PSP | [**Abrir**](https://github.com/GuhClemente/The-3rd-Birthday-PSP-PTBR) |
 | <img src="imagens/samurai-shodown-rpg-1.jpg" width="260" alt="Samurai Shodown RPG"> | **Samurai Shodown RPG** | Neo Geo CD | [**Abrir**](https://github.com/GuhClemente/Samurai-Shodown-RPG-NeoGeoCD-PTBR) |
 | <img src="imagens/alisia-dragoon-1.jpg" width="260" alt="Alisia Dragoon"> | **Alisia Dragoon** | Mega Drive | [**Abrir**](https://github.com/GuhClemente/Alisia-Dragoon-MegaDrive-PTBR) |
+| <img src="imagens/system-shock-2.jpg" width="260" alt="System Shock 2 Remaster"> | **System Shock 2 Remaster**<br>Para a versão antiga; a atual já tem português oficial | PC | [**Abrir**](https://github.com/GuhClemente/System-Shock-2-PC-PTBR) |
 | <img src="imagens/rusty-1.jpg" width="260" alt="Rusty"> | **Rusty**<br>Em teste: falta jogar do começo ao fim | MS-DOS | [**Abrir**](https://github.com/GuhClemente/Rusty-DOS-PTBR) |
 
 ## Em andamento
@@ -41,7 +42,6 @@ Ainda sem download. Cada página mostra o que está pronto e o que falta.
 | <img src="imagens/flashback.jpg" width="260" alt="Flashback"> | **Flashback**<br>Traduzido, com dublagem no Sega CD e no Saturn, em teste | Sega CD, Saturn e MS-DOS | [**Abrir**](https://github.com/GuhClemente/Flashback-PTBR) |
 | <img src="imagens/policenauts.jpg" width="260" alt="Policenauts"> | **Policenauts**<br>Textos traduzidos, dublagem em andamento | Saturn | [**Abrir**](https://github.com/GuhClemente/Policenauts-Saturn-PTBR) |
 | <img src="imagens/radiata-stories.jpg" width="260" alt="Radiata Stories"> | **Radiata Stories**<br>Textos traduzidos, nos testes finais | PlayStation 2 | [**Abrir**](https://github.com/GuhClemente/Radiata-Stories-PS2-PTBR) |
-| <img src="imagens/system-shock-2.jpg" width="260" alt="System Shock 2 Remaster"> | **System Shock 2 Remaster**<br>O jogo já tem textos oficiais em português. A ideia é fazer a dublagem e as placas | PC | [**Abrir**](https://github.com/GuhClemente/System-Shock-2-PC-PTBR) |
 |  | **Snoopy & The Great Mystery Club**<br>Traduzido, download em breve | PC | [**Abrir**](https://github.com/GuhClemente/Snoopy-Great-Mystery-Club-PC-PTBR) |
 |  | **Fairy Tail 2**<br>Traduzido, em revisão | PC | [**Abrir**](https://github.com/GuhClemente/Fairy-Tail-2-PC-PTBR) |
 |  | **Donkey Kong Country Returns HD**<br>No começo | Switch | [**Abrir**](https://github.com/GuhClemente/Donkey-Kong-Country-Returns-HD-PTBR) |
